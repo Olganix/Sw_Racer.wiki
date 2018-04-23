@@ -36,6 +36,9 @@ The game must also somehow keep track when the next animation or bone starts.
       10 = ???: a,b,c
       11 = ???: a
       12 = ???: a
+      13 = ???: *None*
+      14 = ???: *None*
+      15 = ???: *None*
   -->
   <flags u8="0x39" />
 
