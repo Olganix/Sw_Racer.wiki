@@ -23,8 +23,19 @@ The game must also somehow keep track when the next animation or bone starts.
   <!--
     Higher 4 bit: always 3 ?
     Lower 4 bit:
-      8 = Rotation? [0x38]: x,y,z,angle
-      9 = Position? [0x39]: x,y,z
+       0 = ???: *None*
+       1 = ???: a
+       2 = ???: *None*
+       3 = ???: *None*
+       4 = ???: a, b
+       5 = ???: *None*
+       6 = ???: a,b,c,d
+       7 = ???: a,b,c
+       8 = Rotation? [0x38]: x,y,z,angle
+       9 = Position? [0x39]: x,y,z
+      10 = ???: a,b,c
+      11 = ???: a
+      12 = ???: a
   -->
   <flags u8="0x39" />
 
