@@ -59,25 +59,3 @@ The game must also somehow keep track when the next animation or bone starts.
   </ListKeyframes>
 </Anim>
 ```
-
-# Section52
-
-```xml
-<Section52>
-
-  <unk0 u16="0x5" />  <!-- Probably signed int16 -->
-  <unk2 u16="0xffbd" /> <!-- Probably signed int16 -->
-  <unk4 u16="0x16" /> <!-- Probably signed int16 -->
-
-  <unk6 u16="0x0" /> <!-- Always 0? padding? -->
-
-  <unk8 u8="0xff" />
-  <unk9 u8="0x5f" />
-  <unk10 u8="0xf" />
-  <unk11 u8="0x21" />
-  <unk12 u8="0x98" />
-  <unk13 u8="0xf6" />
-  <unk14 u8="0x46" />
-  <unk15 u8="0xff" />
-</Section52>
-```
